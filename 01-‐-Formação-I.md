@@ -9,5 +9,6 @@
 [WordPress Responsivo](https://www.youtube.com/watch?v=agO18ERe-Mg&list=PLR9X8pL__Udjkl80au-f_afLDagGVy3t5) <br>
 [Plugin UPDRAFTPLUS | Como Fazer Backup do Site WordPress 2021](https://www.youtube.com/watch?v=vgBcxeUqJqs&list=PLR9X8pL__UdhRo4BJXkng3_pUdqd1VK8L) <br>
 [GOOGLE TAG MANAGER | Como Configurar no Site WordPress 2021](https://www.youtube.com/watch?v=FLFa4WfM7nw&list=PLR9X8pL__UdjrAQIfO3JMOMzoGPBza1x_) <br>
+[Como Criar SITE PROFISSIONAL Do ZERO Com WORDPRESS e ELEMENTOR FREE (ATUALIZADO 2024)](https://www.youtube.com/watch?v=VPmMLZ_2JGM&list=PLbBId0LuF7ap9Sf10ROy4SIbOu8CBuQSF&index=53) <br>
 
 [Hospedagem de Sites WordPress Hostgator | Registro de Domínio](https://www.youtube.com/watch?v=xpWqRIQvfV8&list=PLR9X8pL__UdjRW8Y7DkBiTMVFHJt041ku) <br>
