@@ -13,6 +13,7 @@
 [GOOGLE TAG MANAGER | Como Configurar no Site WordPress 2021](https://www.youtube.com/watch?v=FLFa4WfM7nw&list=PLR9X8pL__UdjrAQIfO3JMOMzoGPBza1x_) <br>
 [Como Criar SITE PROFISSIONAL Do ZERO Com WORDPRESS e ELEMENTOR FREE (ATUALIZADO 2024)](https://www.youtube.com/watch?v=VPmMLZ_2JGM&list=PLbBId0LuF7ap9Sf10ROy4SIbOu8CBuQSF&index=53) <br>
 
+[Deixe seu Site WORDPRESS muito mais Rápido (100/100) fazendo isso!](https://www.youtube.com/watch?v=U5eesp-y9VQ) <br>
 [Como OTIMIZAR SITE WORDPRESS](https://www.youtube.com/watch?v=uD6Fz6TP67Q&list=PLa3bnULYnrpEQzr1ABQS5NcyT88s9skBb) <br>
 [Como Deixar Seu Site Wordpress MUITO RÁPIDO (Consegui Pontuação Máxima no Google)](https://www.youtube.com/watch?v=gJiY9xhkogo) <br>
 [COMO OTIMIZAR SITE WORDPRESS PARA CARREGAR MAIS RÁPIDO [Transformando imagens em Webp](https://www.youtube.com/watch?v=uCcoBj0DLkI) <br>
