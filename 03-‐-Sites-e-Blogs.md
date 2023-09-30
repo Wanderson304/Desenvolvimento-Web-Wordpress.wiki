@@ -1,4 +1,4 @@
 **Sites e Blogs**
 
 [Mesaque Mota](https://mesaquemota.com.br/) - Site
-[]() <br> - Youtube <br>
+[Academia WPX](https://www.youtube.com/@AcademiaWPX) <br> - Youtube <br>
