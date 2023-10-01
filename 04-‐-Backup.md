@@ -1,0 +1,9 @@
+**Backup**
+
+[Como Fazer BACKUP, RESTAURAR e MIGRAR o WordPress com o WP VIVID](https://www.youtube.com/watch?v=vUukWfyDMQo) <br>
+[Backup Automático Wordpress](https://www.youtube.com/watch?v=xhpi7YOxitM&list=PLLXZb2j89LNrsyn33NRvuBoPri6NWw4Kq) <br>
+
+**Restauração**
+
+[Como Fazer Backup Site Wordpress e Restauração](https://www.youtube.com/watch?v=OfY_cxLD9kI) <br>
+[Como Fazer BACKUP DO WORDPRESS e Enviar para o Google Drive Automaticamente](https://www.youtube.com/watch?v=Pzn3swcw8So) <br>
