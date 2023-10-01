@@ -2,3 +2,4 @@
 
 [Varias aulas de WordPress](https://www.youtube.com/watch?v=PB710kvAqTQ&list=PLNoq3tRsQZutPcnJ0I3zEDkdVjdvQorUT&index=1) <br>
 [Como TRADUZIR Qualquer Parte do Seu Site Sem Plugins (MELHOR QUE LOCO TRANSLATE, SEM BUGS)](https://www.youtube.com/watch?v=w_OYaSPWQHI) <br>
+[COMO TRADUZIR SITE NO WORDPRESS EM VÁRIOS IDIOMAS COM POUCOS CLIQUES (GTranslate)](https://www.youtube.com/watch?v=SN771W9-cxo) <br>
