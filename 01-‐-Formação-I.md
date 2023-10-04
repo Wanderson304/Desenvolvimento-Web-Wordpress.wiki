@@ -5,6 +5,7 @@
 [PLUGIN REALLY SIMPLE SSL | Como Redirecionar o Site para HTTPS - CURSO WORDPRESS 2021 ](https://www.youtube.com/watch?v=FE8PBPwkHA0&list=PLR9X8pL__Udh_6sdjYGkiRCouqCz3duW0) <br>
 [TUTORIAL WordPress Para Iniciantes 2023 | APRENDA TUDO - Domine o WORDPRESS](https://www.youtube.com/watch?v=CxJJWWb2QaY) <br>
 [Estrutura de negocio em hospedagem](https://www.youtube.com/watch?v=p37npp7gbj8&list=PLharsFXQzsVChX6db3jaaZLAt5g9hNTt1) <br>
+[mwpro.com.br/](https://mwpro.com.br/) <br>
 
 [Personalização WordPress](https://www.youtube.com/playlist?list=PLcw81C8ToGAf85J-u9lyB2qj295bk3szV) <br>
 [Dicas de Design com Elementor e WordPress](https://www.youtube.com/watch?v=FsajQ5TcXOI&list=PLa3bnULYnrpEIq6bw77NB5UrPtmiaFdmN) <br>
