@@ -1,5 +1,6 @@
 **Woocommerce**
 
+[Curso WOOCOMMERCE COMPLETO 2024](https://www.youtube.com/watch?v=f6REdJHI_TI&list=PLUeeN-j3A4MSYyn4lxvGdqjQBLcBti7DX) <br>
 
 **Outros**
 
