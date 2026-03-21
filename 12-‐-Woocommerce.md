@@ -5,7 +5,7 @@
 **Notificações**
 
 [Como Colocar Notificação de Vendas no Wordpress](https://www.youtube.com/watch?v=dXmukGj0_vg) <br>
-[WooCommerce NOTIFICAÇÕES DE VENDAS No Celular (PASSO A PASSO)](https://www.youtube.com/watch?v=fHW_wp6Rr1s) <br>
+[WooCommerce NOTIFICAÇÕES DE VENDAS No Celular (PASSO A PASSO)](https://www.youtube.com/watch?v=fHW_wp6Rr1s) - [[BASE]] <br>
 
 **Outros**
 
