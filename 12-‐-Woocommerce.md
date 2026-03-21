@@ -5,6 +5,7 @@
 **Notificações**
 
 [Como Colocar Notificação de Vendas no Wordpress](https://www.youtube.com/watch?v=dXmukGj0_vg) <br>
+[COMO RECEBER PEDIDOS DO WOOCOMMERCE NO WHATSAPP (Integrar Woocommerce com WhatsApp)](https://www.youtube.com/watch?v=fjvJqanhU6k) - [[BASE]] <br>
 [WooCommerce NOTIFICAÇÕES DE VENDAS No Celular (PASSO A PASSO)](https://www.youtube.com/watch?v=fHW_wp6Rr1s) - [[BASE]] <br>
 
 **Outros**
