@@ -1,6 +1,8 @@
 **Woocommerce**
 
 [Curso WOOCOMMERCE COMPLETO 2024](https://www.youtube.com/watch?v=f6REdJHI_TI&list=PLUeeN-j3A4MSYyn4lxvGdqjQBLcBti7DX) <br>
+[Administração Woocommerce](https://www.youtube.com/watch?v=04aY_KIDSaY&list=PLs5vun2FWMlel62cSaLp3gAgST4ZhUOsF) <br>
+[Administração Woocommerce 2](https://www.youtube.com/watch?v=A_a2kshkQyI&list=PLI3e1CLKw9Qg_SEr8XvIR872UbXnwB9EH) <br>
 
 **Notificações**
 
@@ -12,4 +14,4 @@
 
 [Como criar Politica de Reembolso no Woocommerce (Rápido e Fácil) 2023](https://www.youtube.com/watch?v=gyEYkz8Dzvk) <br>
 [Emitir reebolsos no Woocommerce](https://www.youtube.com/watch?v=TiIZacg44s0) <br> 
-[Administração Woocommerce](https://www.youtube.com/watch?v=04aY_KIDSaY&list=PLs5vun2FWMlel62cSaLp3gAgST4ZhUOsF) <br>
+
