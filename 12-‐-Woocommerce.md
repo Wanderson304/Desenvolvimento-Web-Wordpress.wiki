@@ -2,6 +2,11 @@
 
 [Curso WOOCOMMERCE COMPLETO 2024](https://www.youtube.com/watch?v=f6REdJHI_TI&list=PLUeeN-j3A4MSYyn4lxvGdqjQBLcBti7DX) <br>
 
+**Notificações**
+
+[Como Colocar Notificação de Vendas no Wordpress](https://www.youtube.com/watch?v=dXmukGj0_vg) <br>
+[WooCommerce NOTIFICAÇÕES DE VENDAS No Celular (PASSO A PASSO)](https://www.youtube.com/watch?v=fHW_wp6Rr1s) <br>
+
 **Outros**
 
 [Como criar Politica de Reembolso no Woocommerce (Rápido e Fácil) 2023](https://www.youtube.com/watch?v=gyEYkz8Dzvk) <br>
