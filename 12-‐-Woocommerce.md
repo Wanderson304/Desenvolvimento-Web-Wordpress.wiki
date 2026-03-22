@@ -15,9 +15,10 @@
 
 **Nota Fiscal e Impostos**
 
-[Spedy WooCommerce: Como Emitir NOTA FISCAL na Loja Virtual [+ Integrar Spedy no WooCommerce]](https://www.youtube.com/watch?v=Z-cCp-3ChIQ) - [[BASE]] - <br>
+[WooCommerce | Curso Completo | Configurações de Imposto](https://www.youtube.com/watch?v=w1mX1iGtl4c) <br>
 [WooCommerce: Configurações de Imposto](https://www.youtube.com/watch?v=MzFB72OH-xY) <br>
 [Como configurar impostos no WooCommerce](https://www.youtube.com/watch?v=0F0tcu_cHs8) - [[BASE]] - Cálculo Manual<br>
+[Spedy WooCommerce: Como Emitir NOTA FISCAL na Loja Virtual [+ Integrar Spedy no WooCommerce]](https://www.youtube.com/watch?v=Z-cCp-3ChIQ) - [[BASE]] - <br>
 [Configurando Impostos por Produto no Woocommerce](https://www.youtube.com/watch?v=cLdwifT42gs) <br>
 
 [Webmania - Painel WebmaniaBR](https://www.youtube.com/watch?v=sfS-65nQJjM&list=PLdsZ8joXT5P143C_vBOcuEdO4hTJTMhgO) <br>
