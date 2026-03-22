@@ -11,10 +11,13 @@
 [COMO RECEBER PEDIDOS DO WOOCOMMERCE NO WHATSAPP (Integrar Woocommerce com WhatsApp)](https://www.youtube.com/watch?v=fjvJqanhU6k) - [[BASE]] <br>
 [WooCommerce NOTIFICAÇÕES DE VENDAS No Celular (PASSO A PASSO)](https://www.youtube.com/watch?v=fHW_wp6Rr1s) - [[BASE]] <br>
 
-**Nota Fiscal**
+**Nota Fiscal e Impostos**
 
 [Spedy WooCommerce: Como Emitir NOTA FISCAL na Loja Virtual [+ Integrar Spedy no WooCommerce]](https://www.youtube.com/watch?v=Z-cCp-3ChIQ) - [[BASE]]<br>
-[Envie Nota Fiscal no WooCommerce com 1 clique! [Não precisa de API]](https://www.youtube.com/watch?v=zOfdRcOaP9o) <br>
+[WooCommerce: Configurações de Imposto](https://www.youtube.com/watch?v=MzFB72OH-xY) <br>
+[Como configurar impostos no WooCommerce](https://www.youtube.com/watch?v=0F0tcu_cHs8) <br>
+[]() <br>
+[]() <br>
 
 **Outros**
 
