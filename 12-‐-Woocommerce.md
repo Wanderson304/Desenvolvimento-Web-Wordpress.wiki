@@ -15,7 +15,7 @@
 
 [Spedy WooCommerce: Como Emitir NOTA FISCAL na Loja Virtual [+ Integrar Spedy no WooCommerce]](https://www.youtube.com/watch?v=Z-cCp-3ChIQ) - [[BASE]]<br>
 [WooCommerce: Configurações de Imposto](https://www.youtube.com/watch?v=MzFB72OH-xY) <br>
-[Como configurar impostos no WooCommerce](https://www.youtube.com/watch?v=0F0tcu_cHs8) <br>
+[Como configurar impostos no WooCommerce](https://www.youtube.com/watch?v=0F0tcu_cHs8) - [[BASE]] <br>
 []() <br>
 []() <br>
 
