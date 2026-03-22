@@ -1,9 +1,11 @@
 **Woocommerce**
 
 [Curso WOOCOMMERCE COMPLETO 2024](https://www.youtube.com/watch?v=f6REdJHI_TI&list=PLUeeN-j3A4MSYyn4lxvGdqjQBLcBti7DX) <br>
-[Administração Woocommerce](https://www.youtube.com/watch?v=04aY_KIDSaY&list=PLs5vun2FWMlel62cSaLp3gAgST4ZhUOsF) <br>
+[Administração Woocommerce 1.0](https://www.youtube.com/watch?v=04aY_KIDSaY&list=PLs5vun2FWMlel62cSaLp3gAgST4ZhUOsF) <br>
+[Administração Woocommerce 1.2](https://www.youtube.com/watch?v=ReAoDPqmN2Y&list=PLbBId0LuF7aqU-9VFyW_qkt6_4XhNfr-e) <br>
 [Administração Woocommerce 2](https://www.youtube.com/watch?v=A_a2kshkQyI&list=PLI3e1CLKw9Qg_SEr8XvIR872UbXnwB9EH) <br>
 [Administração Woocommerce 3](https://www.youtube.com/watch?v=xm2tAeomVtY&list=PLjS_g6cm2Q4mmDKdVeHzRJySdwYDpmfLS) <br>
+[Administração Woocommerce 4](https://www.youtube.com/watch?v=0F0tcu_cHs8&list=PLhaUg08AKZJqdSbasrbMOWzyeN-7kmljK) <br>
 
 **Notificações**
 
@@ -13,11 +15,19 @@
 
 **Nota Fiscal e Impostos**
 
-[Spedy WooCommerce: Como Emitir NOTA FISCAL na Loja Virtual [+ Integrar Spedy no WooCommerce]](https://www.youtube.com/watch?v=Z-cCp-3ChIQ) - [[BASE]]- Calculo Manual <br>
+[Spedy WooCommerce: Como Emitir NOTA FISCAL na Loja Virtual [+ Integrar Spedy no WooCommerce]](https://www.youtube.com/watch?v=Z-cCp-3ChIQ) - [[BASE]] - <br>
 [WooCommerce: Configurações de Imposto](https://www.youtube.com/watch?v=MzFB72OH-xY) <br>
-[Como configurar impostos no WooCommerce](https://www.youtube.com/watch?v=0F0tcu_cHs8) - [[BASE]] <br>
-[]() <br>
-[]() <br>
+[Como configurar impostos no WooCommerce](https://www.youtube.com/watch?v=0F0tcu_cHs8) - [[BASE]] Calculo Manual<br>
+[Configurando Impostos por Produto no Woocommerce](https://www.youtube.com/watch?v=cLdwifT42gs) <br>
+
+[Webmania - Painel WebmaniaBR](https://www.youtube.com/watch?v=sfS-65nQJjM&list=PLdsZ8joXT5P143C_vBOcuEdO4hTJTMhgO) <br>
+[Webmania - Emissão por REST API](https://www.youtube.com/watch?v=eBSxSLgYJOk&list=PLdsZ8joXT5P1ODaGHmI262bIIjlUFRbnl) <br>
+[Webmania - Configuração Padrão](https://www.youtube.com/watch?v=PbWbTIzCyaQ) <br>
+[Webmania - Configurando woocommerce para emissão de nota fiscal](https://www.youtube.com/watch?v=St9i8AveSlY&list=PLdsZ8joXT5P2YGu1LROJ3TD0w9xqy7Fa_) <br>
+
+[Spedy - Como Emitir NOTA FISCAL na Loja Virtual [+ Integrar Spedy no WooCommerce]](https://www.youtube.com/watch?v=Z-cCp-3ChIQ) - [[BASE]] - <br>
+[Spedy - Como emitir NOTA FISCAL automática! - Como usar o SPEDY](https://www.youtube.com/watch?v=v6YJCX-ATX0) <br>
+
 
 **Outros**
 
