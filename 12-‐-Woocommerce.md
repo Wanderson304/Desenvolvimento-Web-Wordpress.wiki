@@ -3,6 +3,7 @@
 [Curso WOOCOMMERCE COMPLETO 2024](https://www.youtube.com/watch?v=f6REdJHI_TI&list=PLUeeN-j3A4MSYyn4lxvGdqjQBLcBti7DX) <br>
 [Administração Woocommerce](https://www.youtube.com/watch?v=04aY_KIDSaY&list=PLs5vun2FWMlel62cSaLp3gAgST4ZhUOsF) <br>
 [Administração Woocommerce 2](https://www.youtube.com/watch?v=A_a2kshkQyI&list=PLI3e1CLKw9Qg_SEr8XvIR872UbXnwB9EH) <br>
+[Administração Woocommerce 3](https://www.youtube.com/watch?v=xm2tAeomVtY&list=PLjS_g6cm2Q4mmDKdVeHzRJySdwYDpmfLS) <br>
 
 **Notificações**
 
