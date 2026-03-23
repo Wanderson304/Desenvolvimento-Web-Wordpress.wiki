@@ -7,3 +7,8 @@
 [COMO OTIMIZAR SITE WORDPRESS PARA CARREGAR MAIS RÁPIDO [Transformando imagens em Webp]](https://www.youtube.com/watch?v=uCcoBj0DLkI) <br>
 
 [Como instalar e configurar WP Super Cache](https://www.youtube.com/watch?v=cGJie39JtvM) <br>
+
+**Ferramentas**
+
+[Desempenho e velocidade do site](https://wordpress.com/pt-br/support/velocidade-do-site/) <br>
+[Page SPEED](https://pagespeed.web.dev/) - [[BASE]] <br>
