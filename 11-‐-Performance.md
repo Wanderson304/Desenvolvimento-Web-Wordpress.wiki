@@ -12,3 +12,4 @@
 
 [Desempenho e velocidade do site](https://wordpress.com/pt-br/support/velocidade-do-site/) <br>
 [Page SPEED](https://pagespeed.web.dev/) - [[BASE]] <br>
+[Wordpress speed test](https://wordpress.com/speed-test/) - [[BASE]] <br>
