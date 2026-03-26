@@ -14,6 +14,10 @@
 [WooCommerce NOTIFICAÇÕES DE VENDAS No Celular (PASSO A PASSO)](https://www.youtube.com/watch?v=fHW_wp6Rr1s) - [[BASE]] <br>
 [WPNotif](https://pluginpress.com.br/produto/wpnotif-2-0/) - [[BASE]] <br>
 
+**Produtos**
+
+[Como Cadastrar Produtos no WooCommerce [Produto Simples e Produto Variável]](https://www.youtube.com/watch?v=ZZFbSzHiDXc) - [[BASE]] <br>
+
 **Nota Fiscal e Impostos**
 
 [WooCommerce | Curso Completo | Configurações de Imposto](https://www.youtube.com/watch?v=w1mX1iGtl4c) <br>
