@@ -32,6 +32,8 @@
 
 **Parcelamento**
 
+**Obs:** usar o Plugin padrão "WooCommerce Parcelas" <br>
+
 [Como Colocar PREÇO PARCELADO na Grade de Produtos e na Página de Produtos do WooCommerce [GRÁTIS]](https://www.youtube.com/watch?v=4_3ftNIWUI4) - [[BASE]] <br>
 [Tabela de Parcelamento do Mercado Pago no Woocommerce (Rápido e Fácil) 2023](https://www.youtube.com/watch?v=BuUBTpmTNgo) <br>
 [Como Mostrar PARCELAS no WooCommerce + Tabela de Parcelamento [Plugin Grátis e Pró]](https://www.youtube.com/watch?v=JgSkt6ZC0RU) <br>
