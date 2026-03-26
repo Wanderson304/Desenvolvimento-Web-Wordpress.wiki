@@ -4,3 +4,4 @@
 [Como TRADUZIR Qualquer Parte do Seu Site Sem Plugins (MELHOR QUE LOCO TRANSLATE, SEM BUGS)](https://www.youtube.com/watch?v=w_OYaSPWQHI) <br>
 [COMO TRADUZIR SITE NO WORDPRESS EM VÁRIOS IDIOMAS COM POUCOS CLIQUES (GTranslate)](https://www.youtube.com/watch?v=SN771W9-cxo) <br>
 [Como Colocar Site em MODO MANUTENÇÃO [WordPress e Elementor]](https://www.youtube.com/watch?v=KzxUZmids3A) <br>
+[Configurando um Sistema de Reservas em um site Wordpress (Woocommerce Bookings)](https://www.youtube.com/watch?v=WilkarA0Uuk) <br>
