@@ -30,6 +30,11 @@
 [Spedy - Como Emitir NOTA FISCAL na Loja Virtual [+ Integrar Spedy no WooCommerce]](https://www.youtube.com/watch?v=Z-cCp-3ChIQ) - [[BASE]] - <br>
 [Spedy - Como emitir NOTA FISCAL automática! - Como usar o SPEDY](https://www.youtube.com/watch?v=v6YJCX-ATX0) <br>
 
+**Parcelamento**
+
+[Tabela de Parcelamento do Mercado Pago no Woocommerce (Rápido e Fácil) 2023](https://www.youtube.com/watch?v=BuUBTpmTNgo) <br>
+[Como Mostrar PARCELAS no WooCommerce + Tabela de Parcelamento [Plugin Grátis e Pró]](https://www.youtube.com/watch?v=JgSkt6ZC0RU) <br>
+[Como CUSTOMIZAR PARCELAS WOOCOMMERCE Com TABELA, JUROS e DESCONTOS](https://www.youtube.com/watch?v=BtNICwQwq8U) <br>
 
 **Outros**
 
