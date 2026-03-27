@@ -17,6 +17,7 @@
 **Produtos**
 
 [Como Cadastrar Produtos no WooCommerce [Produto Simples e Produto Variável]](https://www.youtube.com/watch?v=ZZFbSzHiDXc) - [[BASE]] <br>
+[Como adicionar estoque aos produtos no WordPress (Rápido e Fácil) 2023](https://www.youtube.com/watch?v=k1u_gq3RN0w) <br>
 
 **Nota Fiscal e Impostos**
 
