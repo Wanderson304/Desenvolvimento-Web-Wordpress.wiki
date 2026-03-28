@@ -48,4 +48,5 @@
 
 [Como criar Politica de Reembolso no Woocommerce (Rápido e Fácil) 2023](https://www.youtube.com/watch?v=gyEYkz8Dzvk) <br>
 [Emitir reebolsos no Woocommerce](https://www.youtube.com/watch?v=TiIZacg44s0) <br> 
+[Como Colocar Um SISTEMA PONTO DE VENDA PDV No Wocoommerce (OliverPOS)](https://www.youtube.com/watch?v=iN6jrdrbGOo) - [[BASE]] <br>
 
