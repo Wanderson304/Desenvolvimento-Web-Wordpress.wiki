@@ -11,3 +11,4 @@
 [Como Adequar e Configurar Seu Site WORDPRESS Para o LGPD e GDPR (PLUGIN GRÁTIS)](https://www.youtube.com/watch?v=bq8TdCkzryo) <br>
 [Como Adequar o Site WordPress a LGPD usando o plugin AdOpt [passo a passo]](https://digitalsan.com.br/como-adequar-o-site-wordpress-a-lgpd-usando-o-plugin-adopt-passo-a-passo/) <br>
 [Adequar e Configurar site WordPress || AdOpt](https://www.youtube.com/watch?v=GQ8UcuQvUhM) <br>
+[Como Esconder o WP-ADMIN do WordPress (WPS Hide Login)](https://www.youtube.com/watch?v=gHHrRPy2bcE) - [[BASE]] <br>
